@@ -5,7 +5,8 @@ Authors@R: c(
     person("Céline", "Boisvenue", email = "celine.boisvenue@nrcan-rncan.gc.ca", role = c("aut", "cre"))
     person("Scott",  "Morken",    email = "scott.morken@nrcan-rncan.gc.ca",     role = c("aut")),
     person("Alex M", "Chubaty",   email = "achubaty@for-cast.ca",               role = c("aut"), comment = c(ORCID = "0000-0001-7146-8135")),
-    person("Eliot",  "McIntire",  email = "eliot.mcintire@nrcan-rncan.gc.ca",   role = c("aut"))
+    person("Eliot",  "McIntire",  email = "eliot.mcintire@nrcan-rncan.gc.ca",   role = c("aut")),
+    person("Susan",  "Murray",    email = "murray.e.susan@gmail.com",           role = c("ctb"))
     )
 Description: Provides wrappers for working with 'libcbm_py' in R.
 URL:
