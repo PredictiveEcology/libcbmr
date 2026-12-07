@@ -2,11 +2,10 @@ Package: libcbmr
 Title: Interface to the Carbon Budget Model Library Based on CBM-CFS3
 Version: 0.0.1.9000
 Authors@R: c(
-    person("Scott", "Morken", email = "scott.morken@nrcan-rncan.gc.ca", role = c("aut")),
-    person("Celine", "Boisvenue", email = "celine.boisvenue@nrcan-rncan.gc.ca", role = c("aut")),
-    person("Alex M", "Chubaty", email = "achubaty@for-cast.ca", role = c("aut", "cre"),
-           comment = c(ORCID = "0000-0001-7146-8135")),
-    person("Eliot", "McIntire", email = "eliot.mcintire@nrcan-rncan.gc.ca", role = c("aut"))
+    person("Céline", "Boisvenue", email = "celine.boisvenue@nrcan-rncan.gc.ca", role = c("aut", "cre"))
+    person("Scott",  "Morken",    email = "scott.morken@nrcan-rncan.gc.ca",     role = c("aut")),
+    person("Alex M", "Chubaty",   email = "achubaty@for-cast.ca",               role = c("aut"), comment = c(ORCID = "0000-0001-7146-8135")),
+    person("Eliot",  "McIntire",  email = "eliot.mcintire@nrcan-rncan.gc.ca",   role = c("aut"))
     )
 Description: Provides wrappers for working with 'libcbm_py' in R.
 URL:
